@@ -24,15 +24,12 @@ EU.org only delegates the domain (NS records); it does **not** host DNS. The zon
   - `evangeline.ns.cloudflare.com`
   - `johnathan.ns.cloudflare.com`
 
-## Step 2 — Request the domain at EU.org
+## Step 2 — Request the domain at EU.org (submitted ✅)
 
-1. Go to **https://nic.eu.org/arf/** and click **Register**; confirm the email.
-2. Log in → **New domain**.
-3. Domain: `elius.eu.org` (5 characters — EU.org auto-accepts names of 4+ characters).
-4. **Name servers**: enter the nameservers from Step 1 (all fields).
-5. Add a short English description (e.g. "Personal encyclopedia website").
-6. Agree to the policy and **Submit**.
-7. Wait for the confirmation email — human review usually takes **a few days to a few weeks** (`elius.eu.org` is a direct EU.org subdomain, so approval is at the manager's discretion; alternatives if refused: `elius.asso.eu.org`, `elius.net.eu.org`).
+- Submitted **14 Dec 2026** under EU.org handle `EA1651-FREE`.
+- **Request ID:** `20261214203841-arf-31429`
+- Nameserver check passed (SOA + NS OK from both Cloudflare nameservers): *No error, storing for validation*.
+- Status: waiting for EU.org human validation — usually **a few days to a few weeks**. Watch the inbox (and spam) for the approval email.
 
 ## Step 3 — Add DNS records (after approval)
 
