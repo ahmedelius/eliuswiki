@@ -19,7 +19,7 @@ Last edited 21 November 2026 · 3 min read · 1 contributor
 > - **Subject of:** [[EliusWiki]]
 > - **Instagram:** [@ielius_](https://www.instagram.com/ielius_/)
 > - **Email:** [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com)
-> - **Wiki:** elius.wiki
+> - **Wiki:** elius.eu.org
 > - **Status:** Active
 
 ## Overview
@@ -51,7 +51,7 @@ When the first project is added, it will be listed here and indexed on the [[Pro
 
 ## About this wiki
 
-EliusWiki is a static site built with plain HTML, CSS, and JavaScript. It has no trackers, no accounts, and no database. The intended domain is **elius.wiki**. More about the project, its design, and how to contribute is on the [[EliusWiki|EliusWiki article]].
+EliusWiki is a static site built with plain HTML, CSS, and JavaScript. It has no trackers, no accounts, and no database. The intended domain is **elius.eu.org**. More about the project, its design, and how to contribute is on the [[EliusWiki|EliusWiki article]].
 
 ## References
 

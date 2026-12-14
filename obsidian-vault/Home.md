@@ -54,6 +54,6 @@ tags: [home, wiki]
 
 ## About this wiki
 
-EliusWiki is a static site built with plain HTML, CSS, and JavaScript. It has no trackers, no accounts, and no database. The intended domain is **elius.wiki**.
+EliusWiki is a static site built with plain HTML, CSS, and JavaScript. It has no trackers, no accounts, and no database. The intended domain is **elius.eu.org**.
 
 [[EliusWiki|Read about the project]]

@@ -2,7 +2,7 @@
 
 A personal encyclopedia for Elius — built as a fast, static wiki with plain HTML, CSS, and JavaScript.
 
-- **Canonical domain:** `elius.wiki`
+- **Canonical domain:** `elius.eu.org`
 - **Instagram:** [@ielius_](https://www.instagram.com/ielius_/)
 - **Email:** [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com)
 
@@ -45,22 +45,24 @@ No build step, no dependencies, no database.
 6. **Change the domain** everywhere with:
 
    ```bash
-   grep -R "elius.wiki" .
+   grep -R "elius.eu.org" .
    ```
 
-## Domain
+## Domain (free: elius.eu.org)
 
-`elius.wiki` is used as the canonical domain throughout the metadata, sitemap, and `CNAME` file.
+`elius.eu.org` is the free canonical domain used throughout the metadata, sitemap, and `CNAME` file. It is a free subdomain from [EU.org](https://nic.eu.org/) (no cost, no renewal fee; manual review).
 
-A public RDAP lookup on 21 November 2026 returned no registration record for `elius.wiki`, which suggests it may be available. This is not a guarantee — confirm availability and pricing at a registrar before buying. Good registrars for a `.wiki` domain include Cloudflare Registrar, Porkbun, and Namecheap.
+To activate it:
 
-Other names that returned no registration record in the same check: `eliuswiki.com`, `eliuswiki.wiki`, `elius.page`, `elius.info`, `elius.site`. (`elius.xyz` is already registered.) If the primary choice is taken, any of these can be used by changing the domain strings noted above.
+1. Pick a free DNS host (e.g. Cloudflare's free plan) and add the zone `elius.eu.org`; note the two nameservers it gives you.
+2. Register at https://nic.eu.org/arf/, then request the domain `elius.eu.org` with those nameservers.
+3. After approval, add the GitHub Pages records at the DNS host (DNS only / no proxy):
+   - `A @ 185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `AAAA @ 2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+   - `CNAME www ahmedelius.github.io`
+4. GitHub → repo → Settings → Pages → confirm custom domain `elius.eu.org`, then tick **Enforce HTTPS** once DNS resolves.
 
-After registering:
-
-1. Point the domain's DNS at your host.
-2. Enable HTTPS.
-3. Keep the `CNAME` file if you deploy with GitHub Pages; other hosts use their own domain settings.
+The domain string lives in `CNAME`, `index.html`, `wiki/*.html`, `404.html`, `sitemap.xml`, `robots.txt`, `assets/js/search-index.js`, and `publish.sh`.
 
 ## GitHub tooling on this machine
 
@@ -85,9 +87,9 @@ The site is published from `main` / root at **https://github.com/ahmedelius/eliu
 
 Staging URL until the custom domain resolves: **https://ahmedelius.github.io/eliuswiki/**
 
-GitHub has already read the committed `CNAME` file and set `elius.wiki` as the custom domain, and it uses `404.html` as the custom 404 page. To make the domain actually serve:
+GitHub has already read the committed `CNAME` file and set `elius.eu.org` as the custom domain, and it uses `404.html` as the custom 404 page. To make the domain actually serve:
 
-1. Buy/control `elius.wiki` and point the apex at GitHub with these A records:
+1. Register `elius.eu.org` at **https://nic.eu.org** and point the apex at GitHub with these A records:
 
    ```text
    185.199.108.153
@@ -118,7 +120,7 @@ GitHub Pages uses branch deployment rather than an Actions workflow because the 
 - Connect the repository or upload the folder.
 - Build command: none.
 - Output directory: `.` (the project root).
-- Add `elius.wiki` as a custom domain in the host's dashboard.
+- Add `elius.eu.org` as a custom domain in the host's dashboard.
 
 The site also works by opening `index.html` directly, though a local server is recommended so that absolute paths and the manifest behave normally.
 

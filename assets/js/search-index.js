@@ -12,7 +12,7 @@ window.ELIUSWIKI_INDEX = [
     url: "wiki/eliuswiki.html",
     category: "About",
     description: "About this personal encyclopedia: purpose, design, technical notes, and how to contribute.",
-    keywords: "eliuswiki wiki about site design html css static domain elius.wiki contribute edit"
+    keywords: "eliuswiki wiki about site design html css static domain elius.eu.org contribute edit"
   },
   {
     title: "Projects",
