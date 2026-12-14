@@ -16,12 +16,13 @@ The site uses the **free** domain **`elius.eu.org`** from [EU.org](https://nic.e
 - `CNAME` = `elius.eu.org`; the Pages custom domain is set to `elius.eu.org`.
 - All site URLs (canonical, Open Graph, sitemap, robots, search index) point to `https://elius.eu.org`.
 
-## Step 1 — Get free DNS hosting (5 min)
+## Step 1 — Free DNS hosting (done)
 
-EU.org only delegates the domain (NS records); it does **not** host DNS. Use a free DNS provider:
+EU.org only delegates the domain (NS records); it does **not** host DNS. The zone is on **Cloudflare** (Free plan), with all nine GitHub Pages records added (DNS only / grey cloud):
 
-- **Cloudflare** (recommended): sign up free → **Add a site** → enter `elius.eu.org` → choose the **Free** plan → copy the two nameservers it shows (like `xxx.ns.cloudflare.com` and `yyy.ns.cloudflare.com`).
-- Alternative: **ClouDNS** free zone (`ns1–ns4.cloudns.net`), or **Hurricane Electric FreeDNS** (`dns.he.net`).
+- **Assigned nameservers:**
+  - `evangeline.ns.cloudflare.com`
+  - `johnathan.ns.cloudflare.com`
 
 ## Step 2 — Request the domain at EU.org
 
