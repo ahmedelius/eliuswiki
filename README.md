@@ -128,6 +128,10 @@ The site also works by opening `index.html` directly, though a local server is r
 
 The email address is deliberately public on this site because it was provided as a contact channel. It will be visible in the HTML source and can be scraped. If that becomes a problem, replace it with a contact form or an obfuscated address.
 
+## License
+
+Copyright © 2026 Elius. All rights reserved. See [LICENSE](LICENSE). The footer of every page carries the same notice. No part of this site (code, design, or text) may be copied, modified, or redistributed without written permission.
+
 ## Checks
 
 ```bash
