@@ -45,7 +45,7 @@ Search is client-side. The index lives in `assets/js/search-index.js` and is sma
 Corrections, additions, and project entries are welcome by email. Send a short note with the page you are correcting and, where possible, a link that supports the change.
 
 > [!tip] How to submit a change
-> Email [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com?subject=EliusWiki%20edit) with the subject “EliusWiki edit”. Include the page name, the exact change, and a source if one exists.
+> Email [ahmedelius34@hotmail.com](mailto:ahmedelius34@hotmail.com?subject=EliusWiki%20edit) with the subject “EliusWiki edit”. Include the page name, the exact change, and a source if one exists.
 
 ## Recent changes
 
@@ -62,7 +62,7 @@ The project includes a `CNAME` file for GitHub Pages and is ready for any static
 ## References
 
 1. EliusWiki project files, including `index.html`, `assets/css/wiki.css`, and `assets/js/wiki.js` (21 November 2026).
-2. Public contact email: [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com).
+2. Public contact email: [ahmedelius34@hotmail.com](mailto:ahmedelius34@hotmail.com).
 
 ---
 

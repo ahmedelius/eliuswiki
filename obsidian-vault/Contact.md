@@ -17,7 +17,7 @@ Last edited 21 November 2026 · 1 min read · 1 contributor
 > [!note] Quick facts
 > - **Public channels:** Instagram, email
 > - **Instagram:** [@ielius_](https://www.instagram.com/ielius_/)
-> - **Email:** [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com)
+> - **Email:** [ahmedelius34@hotmail.com](mailto:ahmedelius34@hotmail.com)
 > - **Best for:** Corrections, entries, permissions
 > - **Status:** Open
 
@@ -26,7 +26,7 @@ Last edited 21 November 2026 · 1 min read · 1 contributor
 | Channel | Handle | Best for |
 |---|---|---|
 | **Instagram** | [@ielius_](https://www.instagram.com/ielius_/) | The public profile for short messages and links. |
-| **Email** | [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com) | Best for corrections, project entries, and longer notes. |
+| **Email** | [ahmedelius34@hotmail.com](mailto:ahmedelius34@hotmail.com) | Best for corrections, project entries, and longer notes. |
 
 ## What to send
 
@@ -45,7 +45,7 @@ There is no guaranteed response time. Messages are read when possible, and corre
 ## References
 
 1. Instagram profile: [@ielius_](https://www.instagram.com/ielius_/).
-2. Public contact email: [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com).
+2. Public contact email: [ahmedelius34@hotmail.com](mailto:ahmedelius34@hotmail.com).
 
 ---
 

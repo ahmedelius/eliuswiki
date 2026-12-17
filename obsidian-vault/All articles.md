@@ -19,4 +19,4 @@ Every page in EliusWiki, in one table.
 | [[Home\|Main page]] | Home | The front page: featured article, browse, and index. | 21 Nov 2026 |
 
 > [!question] Missing an article?
-> Suggest one by emailing [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com?subject=Article%20suggestion%20for%20EliusWiki) with the subject “Article suggestion for EliusWiki”.
+> Suggest one by emailing [ahmedelius34@hotmail.com](mailto:ahmedelius34@hotmail.com?subject=Article%20suggestion%20for%20EliusWiki) with the subject “Article suggestion for EliusWiki”.

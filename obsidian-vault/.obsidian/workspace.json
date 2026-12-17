@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "86129bd784f9eb26",
+        "id": "f0851f932c8d40b2",
         "type": "tabs",
         "children": [
           {
-            "id": "0617894dfc4967af",
+            "id": "ccd1aba52a65a336",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Contact.md",
+                "file": "Elius.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Contact"
+              "title": "Elius"
             }
           }
         ]
@@ -188,8 +188,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "0617894dfc4967af",
+  "active": "ccd1aba52a65a336",
   "lastOpenFiles": [
-    "All articles.md"
+    "Home.md",
+    "All articles.md",
+    "2026-12-15.md",
+    "Elius.md",
+    "README.md",
+    "Contact.md"
   ]
 }

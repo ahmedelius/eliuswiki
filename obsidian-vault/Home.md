@@ -25,7 +25,7 @@ tags: [home, wiki]
 | Quick facts | |
 |---|---|
 | Instagram | [@ielius_](https://www.instagram.com/ielius_/) |
-| Email | [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com) |
+| Email | [ahmedelius34@hotmail.com](mailto:ahmedelius34@hotmail.com) |
 
 [[Elius|Continue reading →]]
 

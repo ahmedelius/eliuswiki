@@ -4,7 +4,7 @@ A personal encyclopedia for Elius — built as a fast, static wiki with plain HT
 
 - **Canonical domain:** `elius.eu.org`
 - **Instagram:** [@ielius_](https://www.instagram.com/ielius_/)
-- **Email:** [ahmedelius34@gmail.com](mailto:ahmedelius34@gmail.com)
+- **Email:** [ahmedelius34@hotmail.com](mailto:ahmedelius34@hotmail.com)
 
 ## Preview locally
 
@@ -38,7 +38,7 @@ No build step, no dependencies, no database.
 5. **Change contact details** everywhere with:
 
    ```bash
-   grep -R "ahmedelius34@gmail.com" .
+   grep -R "ahmedelius34@hotmail.com" .
    grep -R "ielius_" .
    ```
 
@@ -66,7 +66,7 @@ The domain string lives in `CNAME`, `index.html`, `wiki/*.html`, `404.html`, `si
 
 ## GitHub tooling on this machine
 
-- `git` 2.56.0, with global identity `Elius <ahmedelius34@gmail.com>` and `main` as the default branch.
+- `git` 2.56.0, with global identity `Elius <ahmedelius34@hotmail.com>` and `main` as the default branch.
 - `gh` CLI 2.105.0 at `~/.local/bin/gh`, plus bash completion at `~/.local/share/bash-completion/completions/gh`.
 - An ed25519 SSH key at `~/.ssh/id_ed25519` (public key: `~/.ssh/id_ed25519.pub`) and `~/.ssh/config` for `github.com`.
 
